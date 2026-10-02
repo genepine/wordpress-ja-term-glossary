@@ -2,7 +2,7 @@
 
 WordPress翻訳において、特定の英単語・フレーズの訳語をプラグインごとに固定するための [Claude Skill](https://www.anthropic.com/news/skills) です。
 
-[`wordpress-ja-translation-guide`](https://github.com/) が全角半角・句読点・訳語統一ルールなど**表記スタイル全般**のガイドであるのに対し、このSkillは「RSVPは常に参加登録と訳す」のような **個別の単語に対する固定訳語** を、プラグインごとに管理する用語集(glossary)です。同じ英単語でもプラグインによって訳語を変えたい場合に対応できます。
+[`wordpress-ja-translation-guide`](https://github.com/rocket-martue/wordpress-ja-translation-guide/) が全角半角・句読点・訳語統一ルールなど**表記スタイル全般**のガイドであるのに対し、このSkillは「RSVPは常に参加登録と訳す」のような **個別の単語に対する固定訳語** を、プラグインごとに管理する用語集(glossary)です。同じ英単語でもプラグインによって訳語を変えたい場合に対応できます。
 
 ## このSkillがすること
 
