@@ -16,6 +16,7 @@ WordPress翻訳において、特定の英単語・フレーズの訳語をプ�
 | プラグイン | スラッグ | ファイル |
 |---|---|---|
 | [GatherPress](https://wordpress.org/plugins/gatherpress/) | `gatherpress` | [`references/plugins/gatherpress.md`](./references/plugins/gatherpress.md) |
+| [WP 2FA – Two-factor authentication for WordPress](https://wordpress.org/plugins/wp-2fa/) | `wp-2fa` | [`references/plugins/wp-2fa.md`](./references/plugins/wp-2fa.md) |
 
 ## 使い方
 
