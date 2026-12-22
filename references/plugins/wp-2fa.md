@@ -1,6 +1,6 @@
-# GatherPress 指定用語対訳表
+# WP 2FA – Two-factor authentication for WordPress 指定用語対訳表
 
-対象プラグイン: [GatherPress](https://wordpress.org/plugins/wp-2fa/)(スラッグ: `wp-2fa`)
+対象プラグイン: [WP 2FA – Two-factor authentication for WordPress](https://wordpress.org/plugins/wp-2fa/)(スラッグ: `wp-2fa`)
 
 このプラグインの文字列(.po/.pot/readme.txt等)を翻訳・レビューする際に使う指定訳語の一覧。
 新しい対訳がWP 2FA – Two-factor authentication for WordPress向けとして指定されたら、この表に行を追加すること(完全一致のみが対象)。
