@@ -25,6 +25,10 @@ references/
 ├── common.md              # どのプラグインでも共通して使う指定訳語
 └── plugins/
     ├── gatherpress.md      # GatherPress (https://wordpress.org/plugins/gatherpress/) 専用
+<<<<<<< HEAD
+=======
+    ├── wp-2fa.md           # WP 2FA – Two-factor authentication for WordPress (https://wordpress.org/plugins/wp-2fa/) 専用
+>>>>>>> 01d713326f308c984bbcc53339ff5093d1d72c5e
     └── <他のプラグインのスラッグ名>.md   # 今後追加していく
 ```
 
